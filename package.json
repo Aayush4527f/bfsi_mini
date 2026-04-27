@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "concurrently --names BACKEND,FRONTEND --prefix-colors blue,green \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "python -m uvicorn backend.main:app --reload --port 8000"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

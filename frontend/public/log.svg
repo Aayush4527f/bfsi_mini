@@ -1,0 +1,22 @@
+<svg width="200" height="240" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Shield Shape -->
+  <path d="M100 0 
+           L200 40 
+           L200 120 
+           C200 175 150 215 100 240 
+           C50 215 0 175 0 120 
+           L0 40 Z"
+        fill="#0ea5e9"
+        stroke="#0284c7"
+        stroke-width="5"/>
+
+  <!-- Document Symbol -->
+  <rect x="60" y="70" width="80" height="95" rx="10" fill="white"/>
+  
+  <!-- Document Lines -->
+  <line x1="75" y1="95" x2="125" y2="95" stroke="#0f172a" stroke-width="4"/>
+  <line x1="75" y1="115" x2="125" y2="115" stroke="#0f172a" stroke-width="4"/>
+  <line x1="75" y1="135" x2="115" y2="135" stroke="#0f172a" stroke-width="4"/>
+
+</svg>
